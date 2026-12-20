@@ -1,0 +1,6 @@
+{
+  "name": "Vadi Döner Kebap",
+  "description": "Gaziantep Şehitkamil İbrahimli'de yer alan Vadi Döner Kebap için editoryal restoran web sitesi. Et döner, yaprak döner ve İskender lezzetleri, dijital menü ve iletişim bilgileri.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
